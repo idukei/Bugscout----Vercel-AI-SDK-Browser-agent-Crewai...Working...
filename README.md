@@ -9,12 +9,7 @@ Sistema de búsqueda y análisis de vulnerabilidades web orquestado por intelige
 
 ## ⚠️ Aviso Legal
 
-**Este sistema está diseñado exclusivamente para uso autorizado.** El uso contra objetivos sin autorización expresa es un delito informático:
-
-- 🇪🇸 **España:** Art. 197 bis/ter del Código Penal — hasta 5 años de prisión
-- 🇪🇺 **UE:** Directiva NIS2 — responsabilidad penal
-- 🇺🇸 **USA:** CFAA — hasta 10 años por primer delito
-- 🇬🇧 **UK:** Computer Misuse Act 1990 — hasta 10 años
+**Este sistema está diseñado exclusivamente para uso autorizado.** El uso contra objetivos sin autorización expresa es un delito informático
 
 Casos de uso legítimos: programas de bug bounty (HackerOne, Bugcrowd, Intigriti), auditorías con contrato firmado, entornos propios, laboratorios de práctica (DVWA, WebGoat, HackTheBox).
 
